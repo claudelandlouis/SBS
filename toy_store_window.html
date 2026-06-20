@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Toy Store</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:#fff; overflow:hidden; width:100vw; height:100vh; display:flex; align-items:center; justify-content:center; }
+#canvas-wrap {
+  width: 82vw;
+  max-width: 480px;
+  aspect-ratio: 3 / 4;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+canvas.webgl {
+  display:block;
+  width:100% !important;
+  height:100% !important;
+  border-radius:10px;
+}
+#reflection {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  mix-blend-mode: screen;
+  opacity: 0.5;
+  pointer-events: none;
+  will-change: transform;
+  transition: transform 0.05s linear;
+}
+</style>
+</head>
+<body>
+<div id="canvas-wrap">
+  <canvas class="webgl"></canvas>
+  <img id="reflection" src="data:image/png;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAKrAdYDASIAAhEBAxEB/8QAHQAAAQUBAQEBAAAAAAAAAAAAAwABAgQFBgcICf/EAEUQAAIBAwMCBQIEAwQIBQMFAAABAgMEEQUSIQYxEyJBUWEHcRQygZEjUqEIFUKRFjNDYnJzg5M0VIKUsSRT0RclRWPh/8QAGwEAAgMBAQEAAAAAAAAAAAAAAQIAAwQFBgv/xAA0EQACAgICAQMCAwcEAwEBAAAAAQIRAwQSITEFE0EiURQykQZSYXGh0eEVQrHBI4HwQ2L/2gAMAwEAAhEDEQA/APmJ/Aw4xrQzG9BfqOJjIVkJDMkyLRCDD8iEEg/cdY7DDgCPgWB0h8AYyRHBNISRLAtjJCSGY67jkslEMCwSwM0Cw0RHQsDpEJQhmyWCLRCCHzwMkxYCQX6DjDr7ADQ6HQyXBIDChiLJ44IyREQj6ibFgQQEWMO1yJIIBLAkLAgBHQamgcUFguRGPFB4LgntI0wmOClsvSItCwSwJIA1DJcDNE0hYBYaIwQekuSEYhaS5wJJjRNKwjmSO96Wo/lOI0yGWj0bpKi2ovBxt6VRZ0tWNs9L6MtVuU8Hb10oUP0Of6QoKNFPBu6jPbQfPoeE2JcsjOyukea/Ue4221TLxwz5j63uPFvJc57nv/1VvfDtqnPufNWvV/Guqjz6nvP2aw1Dked9XydUYtT8zG7jy7jHtEeVYhDiCAYdCwTpR3TA2RK2HoU+BFqjT8ojM59m2OPosifoPx6jPAqGFkQw7CKMyLJMiQgvuJDD5IAWB0JfckgMZDxJYGiTQrY6QyHQkOAIhMQgBoZoTHYxAixyLA6HBZCOBEsCJZKIDEnwLgNkojgkkOkSwCyURHQ7SEAKQiLRIWCIINoZomMxhSDHHwINgItDDiJZB4hoAYhqYkiyJYphUgVPsFRQy9CYw8hvUUckkPtFEJFAbJQ0V7hqEG5IikXLOHmRVOXRZFdmtpVHMk8HpnR9DMYcHBaVDmPB6l0Tb5jHg896lkqDZ1tOJ6V0/S8O1jx6D61V20JfYtadFU7aK+DO6gnFUZ/Y8avqkdGTpHgX1i1DbCt5u2UeBXdTdOTfds9j+tEv4lRJvGWzxatzM+[truncated by length - file is too long]
